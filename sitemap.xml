@@ -1,15 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <!-- ========== STATIC PAGE ========== -->
+    <!-- ========== STATIC PAGES ========== -->
     <url><loc>https://detally.app/</loc><priority>1.0</priority></url>
+    <url><loc>https://detally.app/go/</loc><priority>0.8</priority></url>
     <url><loc>https://detally.app/blog/</loc><priority>0.9</priority></url>
-    <url><loc>https://detally.app/privacy-policy</loc><priority>0.3</priority></url>
-    <!-- <url><loc>https://detally.app/terms</loc><priority>0.3</priority></url> -->
+    <url><loc>https://detally.app/privacy-policy.html</loc><priority>0.3</priority></url>
+
     <!-- ========== BLOG POSTS ========== -->
-    <!-- <url><loc>https://detally.app/blog/post-title</loc><priority>0.7</priority></url> -->
     <url><loc>https://detally.app/blog/why-small-debts-become-big-problems</loc><priority>0.7</priority></url>
     <url><loc>https://detally.app/blog/why-chat-based-finance-feels-natural</loc><priority>0.7</priority></url>
     <url><loc>https://detally.app/blog/offline-first-personal-finance-matters</loc><priority>0.7</priority></url>
     <url><loc>https://detally.app/blog/messy-money-creates-hidden-anxiety</loc><priority>0.7</priority></url>
-    <!-- add new post url here → -->
+    <url><loc>https://detally.app/blog/debt-accounting-for-small-businesses</loc><priority>0.7</priority></url>
+    <url><loc>https://detally.app/blog/debt-management-accounting-methods</loc><priority>0.7</priority></url>
+    <url><loc>https://detally.app/blog/accounts-receivable-management-cash-flow</loc><priority>0.7</priority></url>
+    <url><loc>https://detally.app/blog/debt-collection-strategies-professional</loc><priority>0.7</priority></url>
+    <url><loc>https://detally.app/blog/send-clear-debt-bill</loc><priority>0.7</priority></url>
+    <url><loc>https://detally.app/blog/recurring-debts-stop-retyping</loc><priority>0.7</priority></url>
 </urlset>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="/assets/favicon/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
+
+    <title>Recurring debts: stop retyping rent every month | Detally Blog</title>
+    <meta name="description"
+        content="Rent, tuition, instalments and subscriptions repeat every month. Here is what a recurring debt needs so it stays accurate without manual re-entry.">
+    <link rel="canonical" href="https://detally.app/blog/recurring-debts-stop-retyping">
+
+    <meta property="og:title" content="Recurring debts: stop retyping rent every month">
+    <meta property="og:description"
+        content="What a recurring debt template needs, and why subscriptions are not the same thing.">
+    <meta property="og:image" content="/assets/detally.png">
+    <meta property="og:url" content="https://detally.app/blog/recurring-debts-stop-retyping">
+    <meta property="og:type" content="article">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Recurring debts: stop retyping rent every month">
+    <meta name="twitter:description" content="Recurring debts need a template, not a repeated message.">
+    <meta name="twitter:image" content="/assets/detally.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/blog/blog.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="/" class="logo-link" aria-label="Detally home">
+                <img src="/assets/logo-detally.webp" alt="Detally logo" class="logo-img" width="42" height="42">
+                <span class="site-title">Detally</span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/#features">Features</a></li>
+                    <li><a href="/#pricing">Pricing</a></li>
+                    <li><a href="/go/">GO</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
+                    <li><a href="/blog/" class="active">Blog</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+                <span class="hamburger"></span>
+                <span class="sr-only">Open menu</span>
+            </button>
+            <a href="https://play.google.com/store/apps/details?id=com.trungho.detally&rdid=com.trungho.detally&feature=md&offerId"
+                class="cta-btn header-cta">Download App</a>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+            <ul>
+                <li><a href="/#features">Features</a></li>
+                <li><a href="/#pricing">Pricing</a></li>
+                <li><a href="/go/">GO</a></li>
+                <li><a href="/#faq">FAQ</a></li>
+                <li><a href="/blog/">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <article class="blog-post">
+            <div class="container">
+                <div class="post-back">
+                    <a href="/blog/" class="back-link">← Back to all posts</a>
+                </div>
+
+                <div class="post-header">
+                    <div class="post-category">Practice / Personal Finance</div>
+                    <h1>Recurring debts: stop retyping rent every month</h1>
+                    <div class="post-meta">
+                        <time datetime="2026-12-06">December 6, 2026</time>
+                        <span>•</span>
+                        <span>7 min read</span>
+                        <span>•</span>
+                        <span>By Detally Team</span>
+                    </div>
+                </div>
+
+                <div class="post-content">
+                    <p>Rent, tuition, a motorbike instalment, a phone plan: the amounts repeat, but the entries do
+                        not create themselves. Retyping the same debt every month feels harmless until a payment is
+                        missed, a month is duplicated, or the amount changes and only one record knows.</p>
+
+                    <p>A recurring debt is not "the same message every month". It is a small schedule with a
+                        beginning, an amount, and a rule for what happens when a period is skipped.</p>
+
+                    <h2>What a recurring debt actually needs</h2>
+
+                    <ul>
+                        <li><strong>Who</strong> — the person or the self-debt the amount belongs to.</li>
+                        <li><strong>How much</strong> — in a single currency, stored precisely.</li>
+                        <li><strong>How often</strong> — monthly, quarterly or yearly. Not "every 30 days" if the
+                            real rule is "the 5th of the month".</li>
+                        <li><strong>When it starts and ends</strong> — a mortgage may run for 30 years; a tuition plan
+                            may end after 10 payments.</li>
+                        <li><strong>What happens when a period is missed</strong> — generate every skipped period, or
+                            only the current one? This is a product decision, not a detail.</li>
+                        <li><strong>How it changes</strong> — an amount edit should affect future periods, not rewrite
+                            history that has already been paid.</li>
+                    </ul>
+
+                    <p>If any of those are missing, the "automation" becomes a new source of wrong balances. A
+                        template without an end date quietly creates a debt forever; a template that retries on
+                        every app open can create the same month twice.</p>
+
+                    <h2>Why repeating a message drifts</h2>
+
+                    <h3>Duplicate periods</h3>
+                    <p>If generation is not tied to a specific period (for example, "June 2026"), opening the app
+                        twice can produce two identical debts. The fix is an idempotency rule: one generated entry
+                        per template and period, no matter how often the app runs.</p>
+
+                    <h3>Skipped periods</h3>
+                    <p>Phones get lost, apps get ignored. If the app was closed for three months, do you want three
+                        catch-up debts or one current one? Both are defensible; silently choosing one is not.</p>
+
+                    <h3>Silent amount changes</h3>
+                    <p>Rent goes up. If the template is edited and history is rebuilt, last year's paid months
+                        suddenly show a different amount. Future periods should change; settled history should not.</p>
+
+                    <h3>Mixing subscriptions with debts</h3>
+                    <p>A streaming plan and a loan are not the same object. A subscription has a renewal date and a
+                        cancellation decision; it has no counterparty balance and no FIFO allocation. Tracking both
+                        in one ledger makes the balance meaningless. Keep them separate: debts in the ledger,
+                        subscriptions in a renewal list.</p>
+
+                    <h2>A practical monthly routine</h2>
+
+                    <ol>
+                        <li>List every fixed obligation once: rent, school, instalments, insurance, subscriptions.</li>
+                        <li>For each, write the amount, the day, and whether it ends. If it never ends, mark it
+                            open-ended on purpose.</li>
+                        <li>Keep one reminder per obligation, not one per payment attempt.</li>
+                        <li>When a payment is made, record it against the period it belongs to. The remainder, if
+                            any, stays visible.</li>
+                        <li>Review the list once a month, not once a day.</li>
+                    </ol>
+
+                    <blockquote>
+                        <p>The goal is not to automate away awareness. It is to spend your attention on the decision,
+                            not on retyping the same line.</p>
+                    </blockquote>
+
+                    <h2>Where Detally is going</h2>
+
+                    <p>Recurring debts and a separate subscription list are on the Detally roadmap. The plan is a
+                        template that generates normal ledger entries, with idempotent generation per period and a
+                        clear policy for missed periods. It is not in the current release.</p>
+
+                    <p>Subscriptions will be a separate, simpler entity: a name, a price, a renewal date, and a
+                        reminder a few days before — enough time to cancel before being charged. They will not be
+                        mixed into the debt balance.</p>
+
+                    <p>Until those ship, the best defence is a single list and an explicit end date. A debt that is
+                        allowed to repeat forever is not a plan; it is a leak.</p>
+
+                    <div class="post-cta">
+                        <p><strong>Track today's debts without a spreadsheet.</strong></p>
+                        <p>Recurring templates are coming; the ledger is ready now.</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.trungho.detally&rdid=com.trungho.detally&feature=md&offerId"
+                            class="cta-btn">Download Detally Free</a>
+                    </div>
+                </div>
+
+                <div class="post-footer">
+                    <div class="post-share">
+                        <span>Share this article:</span>
+                        <a href="#" class="share-twitter">Twitter</a>
+                        <a href="#" class="share-linkedin">LinkedIn</a>
+                        <a href="#" class="share-facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <section class="related-posts">
+            <h3>You might also like</h3>
+            <div class="related-grid">
+                <a href="/blog/send-clear-debt-bill" class="related-card">
+                    <span class="related-category">Practice</span>
+                    <h4>How to send a clear debt bill</h4>
+                    <p class="related-excerpt">What belongs on a bill, and the mistakes that cause disputes.</p>
+                </a>
+                <a href="/blog/why-small-debts-become-big-problems" class="related-card">
+                    <span class="related-category">Awareness</span>
+                    <h4>Why small debts become big problems</h4>
+                    <p class="related-excerpt">Tiny forgotten transactions create silent stress over time.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="/assets/logo-detally.webp" alt="Detally logo" width="44" height="44" loading="lazy">
+                <h3 class="footer-title">Detally</h3>
+                <p>Track clearly. Owe wisely.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="/go/">GO</a>
+                <a href="/privacy-policy.html">Privacy</a>
+                <a href="/blog/">Blog</a>
+                <a href="mailto:hello@detally.app">Contact</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+<script src="/script.js" defer></script>
+
+</html>
